@@ -1,0 +1,360 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fdf8f5;
+  color: #333;
+  min-height: 200vh;
+  height: 100px;
+}
+
+/* HEADER */
+
+header {
+
+  background-color: #fdf8f5;
+
+  height: 500px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.logo {
+  width: 350px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  
+     
+}
+
+
+.texto-header h1 {
+  font-size: 4rem;
+  color: #4b2e39;
+  margin-bottom: 10px;
+}
+
+.texto-header p {
+  font-size: 1.5rem;
+  color: #7a5965;
+}
+
+
+/* NAV */
+
+nav {
+  background-color: #d8a7b1;
+  padding: 20px;
+  text-align: center;
+  margin-top: 15px;
+
+}
+
+.nav-list {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  list-style: none;
+  margin: 0.5rem 0;
+  padding: 15px;
+
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #7a5965;
+  font-weight: 600;
+  transition: 0.3s;
+  font-size: 1.2rem;
+}
+
+
+/* SECCIONES */
+
+section {
+  padding: 70px 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 3rem;
+  color: #4b2e39;
+}
+
+/* PRODUCTOS */
+
+.productos-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background-color: white;
+  width: 260px;
+  border-radius: 15px;
+  overflow: hidden;
+
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.card h3,
+.card p {
+  padding: 15px;
+}
+
+.card h3 {
+  color: #4b2e39;
+}
+.product-button {
+  padding: 1rem;
+  border: none;
+  border-radius: 1rem;
+  background-color: #d8a7b1;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 700;
+}
+
+
+/* ANIMACION */
+
+.carrusel {
+    width: 900px;
+    height: 500px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+
+.slides {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.slides img {
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+    flex-shrink: 0;
+
+    animation: carrusel 20s infinite;
+}
+
+
+@keyframes carrusel {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-100%);
+    }
+
+    45% {
+        transform: translateX(-100%);
+    }
+
+    50% {
+        transform: translateX(-200%);
+    }
+
+    70% {
+        transform: translateX(-200%);
+    }
+
+    75% {
+        transform: translateX(-300%);
+    }
+
+    95% {
+        transform: translateX(-300%);
+    }
+
+    100% {
+        transform: translateX(-400%);
+    }
+}
+
+/* CONTACTO */
+
+form {
+  max-width: 600px;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+input,
+textarea {
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: none;
+  height: 150px;
+}
+
+button {
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+
+  background-color: #d8a7b1;
+  color: white;
+
+  font-size: 1rem;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #b67c89;
+}
+
+/* FOOTER */
+
+footer {
+  background-color: #4b2e39;
+  color: white;
+
+  text-align: center;
+  padding: 25px;
+}
+
+/* RESEÑAS */
+
+.resena-container {
+  display: grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap: 20px;
+}
+
+.resena {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+}
+
+.resena h3 {
+  margin-bottom: 10px;
+  color: #d8a7b1;
+
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+
+
+ header {
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .logo-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .logo {
+    width: 350px;
+  }
+
+  .texto-header h1 {
+    font-size: 2.5rem;
+  }
+
+  .texto-header p {
+    font-size: 1rem;
+  }
+
+
+  .nav-list {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+
+  .productos-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+
+  .resenas-container {
+    grid-template-columns: 1fr;
+  }
+
+
+  .carrusel {
+    width: 95%;
+    height: 300px;
+  }
+
+  .slides img {
+    height: 300px;
+  }
+
+ 
+
+  form {
+    width: 90%;
+  }
+}
+
+
