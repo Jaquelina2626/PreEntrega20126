@@ -15,6 +15,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<meta name="description" content="Luna Bags - Carteras, bolsos y mochilas con estilo y elegancia.">
+<meta name="keywords" content="carteras, bolsos, mochilas, moda, accesorios">
+<meta name="author" content="Tu nombre">
+
+
 </head>
 
 <body>
@@ -48,7 +54,7 @@
       </li>
       <li>
         <a href="./pages/carrito.html">
-          Carrito
+          Carrito (<span id="contador-carrito">0</span>)
         </a>
       </li>
     </ul>
@@ -68,7 +74,13 @@
           <h3>Bandolera Rosa</h3>
           <p>Diseño elegante para cualquier ocasión.</p>
           <p class="product-price"><span>Precio:</span> $50.00</p>
-          <button type="button" class="product-button">Comprar</button>
+          <button
+                  type="button"
+                  class="product-button"
+                  data-nombre="Bandolera Rosa"
+                  data-precio="50">
+                  Comprar
+          </button>
         </div>
 
         <div class="card">
@@ -76,7 +88,14 @@
           <h3>Bolso Negro</h3>
           <p>Minimalista y sofisticada.</p>
           <p class="product-price"><span>Precio:</span> $100.00</p>
-          <button type="button" class="product-button">Comprar</button>
+          
+         <button
+                type="button"
+                class="product-button"
+                data-nombre="Bolso Negro"
+                data-precio="100">
+                Comprar
+         </button>
         </div>
 
         <div class="card">
@@ -84,7 +103,13 @@
           <h3>Cartera Negra</h3>
           <p>Perfecta para destacar tu outfit.</p>
           <p class="product-price"><span>Precio:</span> $150.00</p>
-          <button type="button" class="product-button">Comprar</button>
+          <button 
+                  type="button"
+                  class="product-button"
+                  data-nombre="Cartera Negra"
+                  data-precio="150">
+                  Comprar
+          </button>
         </div>
 
         <div class="card">
@@ -92,7 +117,13 @@
           <h3>Mochila marrón</h3>
           <p>Comodidad y moda en una sola pieza.</p>
           <p class="product-price"><span>Precio:</span> $200.00</p>
-          <button type="button" class="product-button">Comprar</button>
+          <button
+                  type="button"
+                  class="product-button"
+                  data-nombre="Mochila Marrón"
+                  data-precio="200">
+                  Comprar
+          </button>
         </div>
 
       </div>
@@ -121,41 +152,59 @@
     </div>
   </section>
 
-    <!-- MULTIMEDIA -->
-    <section id="video">
-      <h2>Nuestra Colección</h2>
+<section id="video">
+    <h2>Nuestra Colección</h2>
 
-<div class="carrusel">
-    <div class="slides">
+    <div class="carrusel">
+        <div class="slides">
 
-        <img src="img/bandolera.jpg" alt="Bandolera">
+            <img src="img/bandolera.jpg" alt="Bandolera">
+            <img src="img/bolso.jpg" alt="Bolso">
+            <img src="img/cartera.jpg" alt="Cartera">
+            <img src="img/mochila.jpg" alt="Mochila">
+            <img src="img/logo1.png" alt="Logo Luna Bags">
 
-        <img src="img/bolso.jpg" alt="Bolso">
-
-        <img src="img/cartera.jpg" alt="Cartera">
-
-        <img src="img/mochila.jpg" alt="Mochila">
-
-        <img src="img/logo1.png" alt="Logo Luna Bags">
-
+        </div>
     </div>
 
+</section>
 
-</div>
+<section id="productos-api">
+    <h2>Productos Destacados</h2>
 
-  </section>
+    <div id="api-productos" class="productos-container">
+    </div>
+</section>
+
+
+
+
 
     <!-- CONTACTO -->
   <section id="contacto">
       <h2>Contacto</h2>
 
-      <form action="https://formspree.io/f/TU_ID" method="POST">
+    <form id="formulario" action="https://formspree.io/f/TU_ID" method="POST">
 
-        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Tu nombre"
+            required>
 
-        <input type="email" name="email" placeholder="Tu correo electrónico" required>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Tu correo electrónico"
+            required>
 
-        <textarea name="mensaje" placeholder="Escribí tu mensaje" required></textarea>
+        <textarea
+            id="mensaje"
+            name="mensaje"
+            placeholder="Escribí tu mensaje"
+            required></textarea>
 
         <button type="submit">Enviar Consulta</button>
 
@@ -168,6 +217,8 @@
   <footer>
     <p>© 2026 Luna Bags - Todos los derechos reservados</p>
   </footer>
+
+  <script src="script.js"></script>
 
 </body>
 </html>
